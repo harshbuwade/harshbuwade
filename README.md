@@ -9,7 +9,7 @@
 - 💼 Currently working as a **Consultant at Arithwise Solutions**, while building Python projects and exploring Web Development.
 - ⚙️ Interested in **Backend Development, Data Engineering and AI**.
 - 🧠 Exploring **RAG, LLMs, ETL Pipelines and Lakehouse Architectures**.
-- 🧩 Solved **500+ algorithmic problems**.
+- 🧩 Solved **250+ algorithmic problems**.
 - 👨‍💻 Explore my [GitHub Repositories](https://github.com/harshbuwade?tab=repositories).
 - 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/harsh-buwade/).
 
